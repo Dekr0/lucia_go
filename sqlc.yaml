@@ -1,0 +1,9 @@
+version: "2"
+sql:
+  - schema: "sql/schema"
+    queries: "sql/query"
+    engine: "sqlite"
+    gen:
+      go:
+        out: "lib/sqlc"
+        emit_prepared_queries: true 

@@ -1,0 +1,16 @@
+.{
+    .name = .lucia_auth,
+
+    .version = "0.0.0",
+
+    .fingerprint = 0x725e4fdca8269f02, // Changing this has security and trust implications.
+
+    .minimum_zig_version = "0.14.1",
+
+    .dependencies = .{
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+    },
+}
