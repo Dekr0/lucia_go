@@ -1,4 +1,4 @@
-module github.com/Dekr0/miniauth
+module github.com/Dekr0/lucia
 
 go 1.24.6
 

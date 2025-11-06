@@ -4,7 +4,7 @@ import (
 	"log/slog"
 	"net/http"
 
-	"github.com/Dekr0/miniauth/lib/context"
+	"github.com/Dekr0/lucia/lib/context"
 	"golang.org/x/oauth2"
 )
 

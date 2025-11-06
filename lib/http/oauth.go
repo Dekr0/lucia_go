@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"net/url"
 
-	"github.com/Dekr0/miniauth/lib/context"
-	"github.com/Dekr0/miniauth/lib/crypto"
+	"github.com/Dekr0/lucia/lib/context"
+	"github.com/Dekr0/lucia/lib/crypto"
 	"golang.org/x/oauth2"
 	"golang.org/x/oauth2/github"
 )

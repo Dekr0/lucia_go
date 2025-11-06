@@ -6,8 +6,8 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/Dekr0/miniauth/lib/context"
-	_http "github.com/Dekr0/miniauth/lib/http"
+	"github.com/Dekr0/lucia/lib/context"
+	_http "github.com/Dekr0/lucia/lib/http"
 	"golang.org/x/oauth2"
 )
 

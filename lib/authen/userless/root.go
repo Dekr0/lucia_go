@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Dekr0/miniauth/lib/context"
-	"github.com/Dekr0/miniauth/lib/crypto"
-	"github.com/Dekr0/miniauth/lib/sqlc"
+	"github.com/Dekr0/lucia/lib/context"
+	"github.com/Dekr0/lucia/lib/crypto"
+	"github.com/Dekr0/lucia/lib/sqlc"
 )
 
 const ID_ENTROPY = 24 * 8

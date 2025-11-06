@@ -8,7 +8,7 @@ import (
 	"math/rand"
 	"net/http"
 
-	"github.com/Dekr0/miniauth/lib/context"
+	"github.com/Dekr0/lucia/lib/context"
 )
 
 type Template struct {
